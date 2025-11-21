@@ -1,0 +1,23 @@
+    ella and ofri
+    <!DOCTYPE html>
+    <html lang="he">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>hw5 task4</title>
+        <link rel="stylesheet" href="hm5_task4.css">
+    </head>
+    <body>
+        <button class="btn">Click Me</button>
+    </body>
+</html>
+
+css:
+button{
+    background-color: red;
+    padding: 12px,20px;
+    margin-top: 30px;
+    color: white;
+}
+</body>
+</html>

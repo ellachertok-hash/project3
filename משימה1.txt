@@ -1,0 +1,36 @@
+    ella and ofri
+!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task#1</title>
+    <link rel="stylesheet" href="hw5_task1.css">
+</head>
+<body>
+    <div class="first">hello</div>
+    <div class="second">world</div>
+    <div class="third">!</div>
+</body>
+</html>
+
+css:
+.first {
+    padding: 15px;
+    margin: 20px;
+    background-color: blueviolet;
+}
+
+.second {
+    margin: 10px;
+}
+
+.third {
+    height: 100px;
+    width: 200px;
+    background-color: green;
+    padding: 20px;
+    margin: auto;
+}
+</body>
+</html>

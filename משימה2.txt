@@ -1,0 +1,30 @@
+    ella and ofri
+    <!DOCTYPE html>
+    <html lang="he">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>hw5 task2</title>
+        <link rel="stylesheet" href="hm5_task2.css">
+    </head>
+    <body>
+        <div class="color_box">שלום אני תיבה ממורכזת</div>
+    </body>
+</html>
+
+css:
+.color_box {
+    background-color: lightblue;
+    text-align: center;
+    padding: 20px;
+    margin: auto;
+    width: 150px;
+    height: 300px;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    place-items: center;
+    border: 5px solid black;
+}
+</body>
+</html>
